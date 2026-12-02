@@ -1,7 +1,7 @@
 {
     "name": "LeoECSLiteExtensions.AsyncSystem.Tests",
     "rootNamespace": "LeoECSLiteExtensions.Tests",
-    "references": ["LeoECSLiteExtensions.AsyncSystem", "LeoECSLiteExtensions.EcsTask", "Leopotam.EcsLite", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "references": ["GUID:04c302506b524dea39f8f9f0c88a4630", "GUID:b7f6ada0ce13c8f718ca1d2d7030b328", "GUID:e59bf9fc7d5a44b18a819a92edd46163", "GUID:27619889b8ba8c24980f49ee34dbb44a", "GUID:0acc523941302664db1f4e527237feb3"],
     "includePlatforms": ["Editor"],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

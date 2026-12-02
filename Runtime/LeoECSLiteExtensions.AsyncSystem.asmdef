@@ -1,7 +1,7 @@
 {
     "name": "LeoECSLiteExtensions.AsyncSystem",
     "rootNamespace": "LeoECSLiteExtensions.Async",
-    "references": ["Leopotam.EcsLite", "LeoECSLiteExtensions.EcsTask"],
+    "references": ["GUID:e59bf9fc7d5a44b18a819a92edd46163", "GUID:b7f6ada0ce13c8f718ca1d2d7030b328"],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
